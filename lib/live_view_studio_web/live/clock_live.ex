@@ -202,6 +202,7 @@ defmodule LiveViewStudioWeb.ClockLive do
     """
   end
 
+  # TODO: fix sounds
   defp assign_sounds(socket) do
     # https://opengameart.org/content/16-button-clicks
     json =
